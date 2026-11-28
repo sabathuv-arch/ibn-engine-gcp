@@ -1,0 +1,16 @@
+apiVersion: ibn.network.io/v1alpha1
+kind: AccessControlIntent
+metadata:
+  name: isolate-block-a-from-b
+  owner: network-admin
+spec:
+  intent_type: security_policy
+  source_zone:
+    name: cisco-block-a
+    subnet: 192.168.10.0/24
+  destination_zone:
+    name: arista-block-b
+    subnet: 192.168.20.0/24
+  action: isolate
+  protocol: any
+  enforcement_mode: strict
