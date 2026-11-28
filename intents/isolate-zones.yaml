@@ -2,7 +2,7 @@ apiVersion: ibn.network.io/v1alpha1
 kind: AccessControlIntent
 metadata:
   name: isolate-block-a-from-b
-  owner: network-admin
+  owner: netops-user
 spec:
   intent_type: security_policy
   source_zone:
